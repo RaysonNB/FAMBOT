@@ -18,7 +18,7 @@
         <meta property="og:image" content="https://supercatex.github.io/images/rc2026_Home_FAMBOT.JPG">
 
         <link href="./assets/dist/css/bootstrap.min.css" rel="stylesheet">
-        <link href="./style.css?v=2026" rel="stylesheet">
+        <link href="./style.css?v=2027" rel="stylesheet">
 
         <!-- Google tag (gtag.js) -->
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-SSS0BVTYRK"></script>
@@ -37,18 +37,6 @@
             <main>
                 <!-- Hero Showcase -->
                 <section class="mac-hero hero-home" aria-label="Featured Milestone">
-                    <div class="mac-hero-chrome">
-                        <div class="mac-traffic-lights" aria-hidden="true">
-                            <span class="mac-dot red"></span>
-                            <span class="mac-dot yellow"></span>
-                            <span class="mac-dot green"></span>
-                        </div>
-                        <span class="mac-hero-pill">
-                            <span class="pulse-dot"></span>
-                            <span data-zh="2026 仁川世界盃機械人大賽 · 韓國">RoboCup 2026 Incheon · Korea</span>
-                        </span>
-                    </div>
-
                     <div class="mac-hero-content">
                         <div class="mac-hero-copy">
                             <span class="mac-hero-eyebrow" data-zh="澳門創客空間 · 澳門培正中學">Macau Fablab · Pui Ching Middle School</span>
@@ -62,31 +50,45 @@
                     </div>
                 </section>
 
-                <!-- Bento Key Metrics -->
-                <section class="bento-stats" aria-label="Research Group Highlights">
-                    <div class="bento-card">
-                        <div class="stat-icon">🤖</div>
-                        <div class="stat-value">2019–26</div>
-                        <div class="stat-label" data-zh="八載研發傳承">8 Years of Innovation</div>
-                        <p class="stat-desc" data-zh="從 @Home 教育組一路晉升至 Open Platform League 公開平台組">From @Home Education Junior to Open Platform League</p>
+                <!-- Apple-style highlights carousel -->
+                <section class="apple-carousel" aria-label="Research Group Highlights">
+                    <div class="apple-track" id="appleTrack">
+                        <article class="apple-card" style="--card-img:url('./images/TheJourneyOfDeepThinking2019.jpg'); --card-tint:linear-gradient(180deg,#0b1d4d 0%,rgba(11,29,77,.55) 55%,rgba(11,29,77,.9) 100%);">
+                            <div class="apple-card-brand" data-zh="🤖 八載研發傳承">🤖 8 Years of Innovation</div>
+                            <div class="apple-card-body">
+                                <div class="apple-card-big">2019–26</div>
+                                <p data-zh="從 @Home 教育組一路晉升至 Open Platform League 公開平台組">From @Home Education Junior to Open Platform League</p>
+                            </div>
+                            <a class="apple-card-btn" href="./pages/Participation_and_Achievements.html" data-zh="查看歷程">Our journey</a>
+                        </article>
+                        <article class="apple-card" style="--card-img:url('./images/RoboCup2025_FAMBOT_3rd.jpg'); --card-tint:linear-gradient(180deg,#5a3a00 0%,rgba(60,38,0,.5) 55%,rgba(40,24,0,.92) 100%);">
+                            <div class="apple-card-brand" data-zh="🏆 冠軍與三甲">🏆 Podium Finishes</div>
+                            <div class="apple-card-body">
+                                <div class="apple-card-big">10+</div>
+                                <p data-zh="涵蓋 RoboCup 世界賽、日本公開賽及 WRS 世界機械人峰會">Across RoboCup World, Japan Open &amp; World Robot Summit</p>
+                            </div>
+                            <a class="apple-card-btn" href="./pages/Participation_and_Achievements.html" data-zh="觀看得獎">See awards</a>
+                        </article>
+                        <article class="apple-card" style="--card-img:url('./images/rc2026_Home_FAMBOT.JPG'); --card-tint:linear-gradient(180deg,#3a0a18 0%,rgba(58,10,24,.5) 55%,rgba(40,6,16,.92) 100%);">
+                            <div class="apple-card-brand" data-zh="⚙️ 學生研發隊伍">⚙️ Student Robotics Teams</div>
+                            <div class="apple-card-body">
+                                <div class="apple-card-big">15+</div>
+                                <p data-zh="自主完成結構 CAD、嵌入式控制、SLAM 導航與深度學習部署">Hands-on 3D CAD, SLAM navigation, Re-ID &amp; multimodal HRI</p>
+                            </div>
+                            <a class="apple-card-btn" href="./pages/research_n_development.html" data-zh="探索研發">Explore R&amp;D</a>
+                        </article>
+                        <article class="apple-card" style="--card-img:url('./images/Yauaward2021.jpg'); --card-tint:linear-gradient(180deg,#07323a 0%,rgba(7,50,58,.5) 55%,rgba(4,30,36,.92) 100%);">
+                            <div class="apple-card-brand" data-zh="📄 開源共享">📄 Open Lab</div>
+                            <div class="apple-card-body">
+                                <div class="apple-card-big" data-zh="TDP · 論文">TDPs &amp; Papers</div>
+                                <p data-zh="公開歷屆 TDP、海報及丘成桐中學科學獎研究報告">Published TDPs, posters &amp; S.T. Yau Science Award papers</p>
+                            </div>
+                            <a class="apple-card-btn" href="#directory-heading" data-zh="瀏覽資料">Browse</a>
+                        </article>
                     </div>
-                    <div class="bento-card">
-                        <div class="stat-icon">🏆</div>
-                        <div class="stat-value">10+</div>
-                        <div class="stat-label" data-zh="國際及地區冠軍與三甲">Championships &amp; Podiums</div>
-                        <p class="stat-desc" data-zh="涵蓋 RoboCup 世界賽、日本公開賽及 WRS 世界機械人峰會">Across RoboCup World, Japan Open &amp; World Robot Summit</p>
-                    </div>
-                    <div class="bento-card">
-                        <div class="stat-icon">⚙️</div>
-                        <div class="stat-value">15+</div>
-                        <div class="stat-label" data-zh="支學生研發隊伍">Student Robotics Teams</div>
-                        <p class="stat-desc" data-zh="自主完成結構 CAD、嵌入式控制、SLAM 導航與深度學習部署">Hands-on 3D CAD, SLAM navigation, Re-ID &amp; multimodal HRI</p>
-                    </div>
-                    <div class="bento-card">
-                        <div class="stat-icon">📄</div>
-                        <div class="stat-value" data-zh="開源共享">Open Lab</div>
-                        <div class="stat-label" data-zh="技術論文與科研獎項">TDPs, CAD &amp; Science Awards</div>
-                        <p class="stat-desc" data-zh="公開歷屆 TDP、海報及丘成桐中學科學獎研究報告">Published TDPs, posters &amp; S.T. Yau Science Award papers</p>
+                    <div class="apple-controls">
+                        <div class="apple-dots" id="appleDots" role="tablist" aria-label="Slides"></div>
+                        <button type="button" class="apple-play" id="applePlay" aria-label="Pause autoplay">❚❚</button>
                     </div>
                 </section>
 
@@ -571,6 +573,6 @@
         </div>
 
         <script src="./assets/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="./assets/js/site.js?v=2026"></script>
+        <script src="./assets/js/site.js?v=2027"></script>
     </body>
 </html>
