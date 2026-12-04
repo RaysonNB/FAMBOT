@@ -1,0 +1,1606 @@
+/* ==========================================================================
+   Macau Fablab — AI Home Service Robot Research Group
+   macOS Design System (Vibrancy, Frosted Glass, Bento Cards, Light & Dark)
+   ========================================================================== */
+
+:root {
+    --mac-bg: #f5f5f7;
+    --mac-bg-ambient: radial-gradient(ellipse 90% 420px at 50% -80px, rgba(225, 29, 72, 0.10), rgba(0, 113, 227, 0.06) 48%, transparent 78%);
+    --mac-surface: rgba(255, 255, 255, 0.82);
+    --mac-surface-solid: #ffffff;
+    --mac-surface-subtle: rgba(255, 255, 255, 0.62);
+    --mac-glass: rgba(255, 255, 255, 0.76);
+    --mac-glass-strong: rgba(250, 250, 252, 0.96);
+    --mac-fill: rgba(118, 118, 128, 0.11);
+    --mac-fill-hover: rgba(118, 118, 128, 0.18);
+    --mac-segment-active: #ffffff;
+
+    --mac-border: rgba(0, 0, 0, 0.08);
+    --mac-border-strong: rgba(0, 0, 0, 0.14);
+    --mac-divider: rgba(60, 60, 67, 0.10);
+    --mac-specular: inset 0 1px 0 rgba(255, 255, 255, 0.75);
+
+    --mac-text: #1d1d1f;
+    --mac-text-secondary: #515154;
+    --mac-text-tertiary: #86868b;
+
+    --mac-accent: #e11d48;
+    --mac-accent-hover: #be123c;
+    --mac-accent-soft: rgba(225, 29, 72, 0.10);
+    --mac-blue: #0066cc;
+    --mac-blue-soft: rgba(0, 102, 204, 0.10);
+
+    --medal-gold-bg: rgba(245, 158, 11, 0.15);
+    --medal-gold-text: #92400e;
+    --medal-gold-border: rgba(245, 158, 11, 0.32);
+
+    --medal-silver-bg: rgba(100, 116, 139, 0.14);
+    --medal-silver-text: #334155;
+    --medal-silver-border: rgba(100, 116, 139, 0.28);
+
+    --medal-bronze-bg: rgba(234, 88, 12, 0.13);
+    --medal-bronze-text: #9a3412;
+    --medal-bronze-border: rgba(234, 88, 12, 0.28);
+
+    --medal-special-bg: rgba(168, 85, 247, 0.12);
+    --medal-special-text: #6b21a8;
+    --medal-special-border: rgba(168, 85, 247, 0.26);
+
+    --shadow-window: 0 12px 36px -8px rgba(0, 0, 0, 0.09), 0 2px 8px rgba(0, 0, 0, 0.04);
+    --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.03);
+    --shadow-card-hover: 0 14px 34px rgba(0, 0, 0, 0.10), 0 2px 8px rgba(0, 0, 0, 0.04);
+    --shadow-nav: 0 8px 30px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+    --shadow-segment: 0 1px 3px rgba(0, 0, 0, 0.12), 0 0.5px 1px rgba(0, 0, 0, 0.08);
+
+    --radius-xs: 8px;
+    --radius-sm: 12px;
+    --radius-md: 16px;
+    --radius-lg: 22px;
+    --radius-xl: 26px;
+    --ease-mac: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+[data-bs-theme="dark"] {
+    --mac-bg: #09090b;
+    --mac-bg-ambient: radial-gradient(ellipse 90% 440px at 50% -90px, rgba(255, 55, 95, 0.16), rgba(41, 151, 255, 0.09) 48%, transparent 78%);
+    --mac-surface: rgba(28, 28, 30, 0.78);
+    --mac-surface-solid: #1c1c1e;
+    --mac-surface-subtle: rgba(36, 36, 38, 0.62);
+    --mac-glass: rgba(28, 28, 30, 0.76);
+    --mac-glass-strong: rgba(30, 30, 34, 0.96);
+    --mac-fill: rgba(118, 118, 128, 0.24);
+    --mac-fill-hover: rgba(118, 118, 128, 0.34);
+    --mac-segment-active: rgba(99, 99, 102, 0.65);
+
+    --mac-border: rgba(255, 255, 255, 0.10);
+    --mac-border-strong: rgba(255, 255, 255, 0.18);
+    --mac-divider: rgba(255, 255, 255, 0.09);
+    --mac-specular: inset 0 1px 0 rgba(255, 255, 255, 0.09);
+
+    --mac-text: #f5f5f7;
+    --mac-text-secondary: #a1a1a6;
+    --mac-text-tertiary: #6e6e73;
+
+    --mac-accent: #ff375f;
+    --mac-accent-hover: #ff6482;
+    --mac-accent-soft: rgba(255, 55, 95, 0.16);
+    --mac-blue: #2997ff;
+    --mac-blue-soft: rgba(41, 151, 255, 0.15);
+
+    --medal-gold-bg: rgba(255, 214, 10, 0.15);
+    --medal-gold-text: #ffd60a;
+    --medal-gold-border: rgba(255, 214, 10, 0.30);
+
+    --medal-silver-bg: rgba(203, 213, 225, 0.14);
+    --medal-silver-text: #e2e8f0;
+    --medal-silver-border: rgba(203, 213, 225, 0.26);
+
+    --medal-bronze-bg: rgba(255, 159, 10, 0.15);
+    --medal-bronze-text: #ff9f0a;
+    --medal-bronze-border: rgba(255, 159, 10, 0.28);
+
+    --medal-special-bg: rgba(191, 90, 242, 0.16);
+    --medal-special-text: #d98ff8;
+    --medal-special-border: rgba(191, 90, 242, 0.30);
+
+    --shadow-window: 0 18px 48px rgba(0, 0, 0, 0.55), 0 2px 10px rgba(0, 0, 0, 0.35);
+    --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.38);
+    --shadow-card-hover: 0 16px 40px rgba(0, 0, 0, 0.55);
+    --shadow-nav: 0 10px 32px rgba(0, 0, 0, 0.50);
+    --shadow-segment: 0 1px 4px rgba(0, 0, 0, 0.40);
+}
+
+/* ---------- Base & Typography ---------- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 92px;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang HK", "PingFang TC", "Microsoft JhengHei", "Segoe UI", system-ui, sans-serif;
+    background-color: var(--mac-bg);
+    background-image: var(--mac-bg-ambient);
+    background-repeat: no-repeat;
+    color: var(--mac-text);
+    line-height: 1.6;
+    font-size: 15px;
+    margin: 0;
+    min-height: 100vh;
+    transition: background-color 0.3s var(--ease-mac), color 0.3s var(--ease-mac);
+}
+
+.mac-shell {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0.85rem 1.25rem 3.5rem;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang HK", "PingFang TC", system-ui, sans-serif;
+    color: var(--mac-text);
+    letter-spacing: -0.022em;
+    line-height: 1.24;
+    margin-top: 0;
+}
+
+p {
+    color: var(--mac-text-secondary);
+    line-height: 1.72;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 0.97rem;
+}
+
+a {
+    color: var(--mac-blue);
+    text-decoration: none;
+    transition: color 0.18s var(--ease-mac), opacity 0.18s var(--ease-mac);
+}
+a:hover {
+    color: var(--mac-accent);
+}
+
+/* ---------- Sticky macOS Vibrancy Navigation Bar ---------- */
+.mac-topbar-wrap {
+    position: sticky;
+    top: 12px;
+    z-index: 1040;
+    margin-bottom: 1.5rem;
+}
+
+.mac-navbar {
+    border: 1px solid var(--mac-border);
+    box-shadow: var(--mac-specular), var(--shadow-nav);
+    border-radius: var(--radius-md);
+    padding: 0.5rem 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    position: relative;
+}
+.mac-navbar::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: var(--mac-glass);
+    backdrop-filter: saturate(180%) blur(24px);
+    -webkit-backdrop-filter: saturate(180%) blur(24px);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.mac-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    text-decoration: none;
+    color: var(--mac-text);
+    min-width: 0;
+    padding: 0.2rem 0.35rem;
+    border-radius: var(--radius-sm);
+    transition: background 0.2s var(--ease-mac);
+}
+.mac-brand:hover {
+    background: var(--mac-fill);
+    color: var(--mac-text);
+}
+
+.mac-brand-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    flex-shrink: 0;
+    box-shadow: 0 2px 6px rgba(225, 29, 72, 0.28);
+}
+
+.mac-brand-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+.mac-brand-title {
+    font-weight: 700;
+    font-size: 0.88rem;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+    color: var(--mac-text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.mac-brand-sub {
+    font-size: 0.72rem;
+    color: var(--mac-text-secondary);
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mac-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.mac-nav-item {
+    position: relative;
+}
+
+.mac-nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.28rem;
+    padding: 0.42rem 0.72rem;
+    border-radius: 9px;
+    font-size: 0.83rem;
+    font-weight: 500;
+    color: var(--mac-text-secondary);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.18s var(--ease-mac), color 0.18s var(--ease-mac);
+}
+.mac-nav-link:hover {
+    background: var(--mac-fill);
+    color: var(--mac-text);
+}
+.mac-nav-link.active {
+    background: var(--mac-accent-soft);
+    color: var(--mac-accent);
+    font-weight: 600;
+}
+
+/* macOS Popover Menu for Dropdown */
+.mac-navbar .dropdown-menu {
+    background: var(--mac-glass-strong);
+    backdrop-filter: saturate(180%) blur(28px);
+    -webkit-backdrop-filter: saturate(180%) blur(28px);
+    border: 1px solid var(--mac-border-strong);
+    border-radius: 14px;
+    box-shadow: var(--shadow-window);
+    padding: 0.4rem;
+    margin-top: 0.45rem !important;
+    max-height: 70vh;
+    overflow-y: auto;
+    min-width: 240px;
+}
+
+.mac-navbar .dropdown-header {
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--mac-text-tertiary);
+    padding: 0.35rem 0.65rem 0.2rem;
+}
+
+.mac-navbar .dropdown-item {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--mac-text);
+    border-radius: 8px;
+    padding: 0.42rem 0.65rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    transition: background 0.14s ease, color 0.14s ease;
+}
+.mac-navbar .dropdown-item:hover,
+.mac-navbar .dropdown-item:focus {
+    background: var(--mac-accent);
+    color: #fff;
+}
+.mac-navbar .dropdown-item .team-year {
+    font-size: 0.72rem;
+    font-variant-numeric: tabular-nums;
+    opacity: 0.68;
+}
+.mac-navbar .dropdown-divider {
+    border-top-color: var(--mac-divider);
+    margin: 0.3rem 0.4rem;
+}
+
+/* Right-side macOS Controls (Segmented Lang + Theme + Mobile Burger) */
+.mac-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    flex-shrink: 0;
+}
+
+.mac-segmented {
+    display: inline-flex;
+    align-items: center;
+    background: var(--mac-fill);
+    padding: 2px;
+    border-radius: 9px;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.mac-seg-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--mac-text-secondary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.28rem 0.58rem;
+    border-radius: 7px;
+    cursor: pointer;
+    line-height: 1.1;
+    transition: background 0.2s var(--ease-mac), color 0.2s var(--ease-mac), box-shadow 0.2s var(--ease-mac);
+}
+.mac-seg-btn:hover {
+    color: var(--mac-text);
+}
+.mac-seg-btn.active {
+    background: var(--mac-segment-active);
+    color: var(--mac-text);
+    box-shadow: var(--shadow-segment);
+}
+
+.mac-icon-btn {
+    appearance: none;
+    border: 1px solid var(--mac-border);
+    background: var(--mac-fill);
+    color: var(--mac-text);
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    transition: background 0.18s var(--ease-mac), transform 0.18s var(--ease-mac);
+}
+.mac-icon-btn:hover {
+    background: var(--mac-fill-hover);
+}
+.mac-icon-btn:active {
+    transform: scale(0.94);
+}
+.mac-icon-btn svg {
+    width: 16px;
+    height: 16px;
+}
+
+.mac-mobile-toggle {
+    display: none;
+}
+
+/* ---------- macOS Window & Traffic Lights ---------- */
+.mac-window {
+    background: var(--mac-surface);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border: 1px solid var(--mac-border);
+    box-shadow: var(--mac-specular), var(--shadow-window);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.mac-titlebar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.65rem 1rem;
+    background: var(--mac-surface-subtle);
+    border-bottom: 1px solid var(--mac-divider);
+    gap: 0.75rem;
+}
+
+.mac-traffic-lights {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    flex-shrink: 0;
+}
+.mac-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.18);
+}
+.mac-dot.red    { background: #ff5f57; }
+.mac-dot.yellow { background: #febc2e; }
+.mac-dot.green  { background: #28c840; }
+
+.mac-window-title {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--mac-text-secondary);
+    letter-spacing: -0.005em;
+    text-align: center;
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mac-window-meta {
+    font-size: 0.73rem;
+    color: var(--mac-text-tertiary);
+    font-variant-numeric: tabular-nums;
+    min-width: 48px;
+    text-align: right;
+}
+
+/* ---------- Hero Banners (macOS Showcase Style) ---------- */
+.mac-hero {
+    position: relative;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    min-height: 410px;
+    display: flex;
+    align-items: flex-end;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid var(--mac-border);
+    box-shadow: var(--shadow-window);
+    margin-bottom: 1.5rem;
+}
+.mac-hero.subpage-hero {
+    min-height: 290px;
+}
+
+.mac-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.12) 0%, rgba(0, 0, 0, 0.22) 42%, rgba(9, 9, 11, 0.82) 100%);
+    z-index: 1;
+}
+
+.mac-hero-chrome {
+    position: absolute;
+    top: 14px;
+    left: 16px;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.mac-hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    background: rgba(20, 20, 22, 0.56);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #fff;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+}
+.mac-hero-pill .pulse-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #30d158;
+    box-shadow: 0 0 0 3px rgba(48, 209, 88, 0.25);
+}
+
+.mac-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 2rem 2.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.25rem;
+}
+
+.mac-hero-copy {
+    max-width: 680px;
+}
+
+.mac-hero-eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #ff6482;
+    margin-bottom: 0.35rem;
+}
+
+.mac-hero h1 {
+    color: #ffffff;
+    font-size: clamp(1.75rem, 3.4vw, 2.65rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.mac-hero p {
+    color: rgba(245, 245, 247, 0.88);
+    font-size: 0.98rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+    max-width: 58ch;
+}
+
+.mac-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+/* Hero Background Images */
+.hero-home          { background-image: url("./images/rc2026_all.JPG"); }
+.hero-achievements  { background-image: url("./images/feature3.jpg"); }
+.hero-videos        { background-image: url("./images/demo_image.jpg"); }
+.hero-rnd           { background-image: url("./images/demo_image4.jpg"); }
+.hero-contact       { background-image: url("./images/competition_image.jpg"); }
+
+/* ---------- macOS Buttons ---------- */
+.mac-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.42rem;
+    padding: 0.55rem 1.05rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: transform 0.18s var(--ease-mac), background 0.18s var(--ease-mac), box-shadow 0.18s var(--ease-mac), color 0.18s var(--ease-mac);
+    white-space: nowrap;
+}
+.mac-btn:active {
+    transform: scale(0.97);
+}
+.mac-btn-primary {
+    background: var(--mac-accent);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(225, 29, 72, 0.38);
+}
+.mac-btn-primary:hover {
+    background: var(--mac-accent-hover);
+    color: #fff;
+}
+.mac-btn-glass {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    border-color: rgba(255, 255, 255, 0.28);
+    color: #fff;
+}
+.mac-btn-glass:hover {
+    background: rgba(255, 255, 255, 0.28);
+    color: #fff;
+}
+.mac-btn-subtle {
+    background: var(--mac-fill);
+    color: var(--mac-text);
+    border-color: var(--mac-border);
+}
+.mac-btn-subtle:hover {
+    background: var(--mac-fill-hover);
+    color: var(--mac-text);
+}
+
+/* ---------- Bento Grid & Stat Cards ---------- */
+.bento-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.bento-card {
+    background: var(--mac-surface);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border: 1px solid var(--mac-border);
+    box-shadow: var(--mac-specular), var(--shadow-card);
+    border-radius: var(--radius-lg);
+    padding: 1.35rem 1.45rem;
+    transition: transform 0.24s var(--ease-mac), box-shadow 0.24s var(--ease-mac), border-color 0.24s var(--ease-mac);
+}
+.bento-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--mac-specular), var(--shadow-card-hover);
+    border-color: var(--mac-border-strong);
+}
+
+.stat-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+    background: var(--mac-accent-soft);
+    color: var(--mac-accent);
+}
+.stat-value {
+    font-size: 1.85rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    color: var(--mac-text);
+    margin-bottom: 0.25rem;
+}
+.stat-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--mac-text);
+    margin-bottom: 0.15rem;
+}
+.stat-desc {
+    font-size: 0.78rem;
+    color: var(--mac-text-tertiary);
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* ---------- About / Spotlight Bento Section ---------- */
+.bento-about {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 1.15rem;
+    margin-bottom: 2.5rem;
+}
+
+.bento-about-story {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.bento-spotlight-photo {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    min-height: 280px;
+    border: 1px solid var(--mac-border);
+    box-shadow: var(--shadow-card);
+    background: #111;
+}
+.bento-spotlight-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s var(--ease-mac);
+}
+.bento-spotlight-photo:hover img {
+    transform: scale(1.03);
+}
+.bento-spotlight-caption {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    padding: 0.7rem 0.95rem;
+    border-radius: 14px;
+    background: rgba(20, 20, 22, 0.68);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #fff;
+}
+.bento-spotlight-caption strong {
+    display: block;
+    font-size: 0.86rem;
+    margin-bottom: 0.1rem;
+}
+.bento-spotlight-caption span {
+    font-size: 0.76rem;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.65rem;
+}
+.tech-tag {
+    font-size: 0.76rem;
+    font-weight: 500;
+    padding: 0.28rem 0.68rem;
+    border-radius: 999px;
+    background: var(--mac-fill);
+    color: var(--mac-text-secondary);
+    border: 1px solid var(--mac-border);
+}
+
+/* ---------- Section Headers & Filter Bar ---------- */
+.mac-section {
+    margin-bottom: 2.75rem;
+}
+
+.mac-section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.85rem;
+    margin-bottom: 1.1rem;
+}
+
+.mac-section-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--mac-accent);
+    margin-bottom: 0.2rem;
+}
+
+.mac-section-title {
+    font-size: 1.55rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.mac-filter-bar {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 3px;
+    background: var(--mac-fill);
+    padding: 3px;
+    border-radius: 11px;
+}
+.mac-filter-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--mac-text-secondary);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.36rem 0.78rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.18s var(--ease-mac), color 0.18s var(--ease-mac), box-shadow 0.18s var(--ease-mac);
+}
+.mac-filter-btn:hover {
+    color: var(--mac-text);
+}
+.mac-filter-btn.active {
+    background: var(--mac-segment-active);
+    color: var(--mac-text);
+    box-shadow: var(--shadow-segment);
+}
+
+/* ---------- macOS Grouped Inset Lists (System Settings Style) ---------- */
+.mac-group-card {
+    background: var(--mac-surface);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border: 1px solid var(--mac-border);
+    box-shadow: var(--mac-specular), var(--shadow-card);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.mac-group-header {
+    padding: 0.9rem 1.35rem;
+    background: var(--mac-surface-subtle);
+    border-bottom: 1px solid var(--mac-divider);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+.mac-group-header h3 {
+    font-size: 1.02rem;
+    font-weight: 700;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.mac-group-count {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--mac-text-tertiary);
+    background: var(--mac-fill);
+    padding: 0.18rem 0.58rem;
+    border-radius: 999px;
+}
+
+.mac-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.mac-list-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    padding: 0.9rem 1.35rem;
+    border-bottom: 1px solid var(--mac-divider);
+    transition: background 0.16s var(--ease-mac);
+}
+.mac-list-row:last-child {
+    border-bottom: none;
+}
+.mac-list-row:hover {
+    background: var(--mac-fill);
+}
+
+.mac-row-main {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem 0.75rem;
+    min-width: 0;
+    flex: 1 1 360px;
+}
+
+.cohort-chip {
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--mac-text-tertiary);
+    background: var(--mac-fill);
+    border: 1px solid var(--mac-border);
+    padding: 0.16rem 0.5rem;
+    border-radius: 6px;
+    flex-shrink: 0;
+    min-width: 4.5rem;
+    text-align: center;
+}
+
+.mac-row-title {
+    font-weight: 600;
+    font-size: 0.93rem;
+    color: var(--mac-text);
+}
+
+/* Medal & Award Badges */
+.medal-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    line-height: 1.25;
+}
+.medal-gold {
+    background: var(--medal-gold-bg);
+    color: var(--medal-gold-text);
+    border-color: var(--medal-gold-border);
+}
+.medal-silver {
+    background: var(--medal-silver-bg);
+    color: var(--medal-silver-text);
+    border-color: var(--medal-silver-border);
+}
+.medal-bronze {
+    background: var(--medal-bronze-bg);
+    color: var(--medal-bronze-text);
+    border-color: var(--medal-bronze-border);
+}
+.medal-special {
+    background: var(--medal-special-bg);
+    color: var(--medal-special-text);
+    border-color: var(--medal-special-border);
+}
+
+/* Resource Action Pills (TDP, Poster, Video, Live Demo, CAD, More) */
+.mac-row-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.38rem;
+}
+
+.res-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.28rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.26rem 0.62rem;
+    border-radius: 8px;
+    background: var(--mac-surface-solid);
+    color: var(--mac-text-secondary);
+    border: 1px solid var(--mac-border-strong);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    text-decoration: none;
+    transition: background 0.16s var(--ease-mac), color 0.16s var(--ease-mac), border-color 0.16s var(--ease-mac), transform 0.16s var(--ease-mac);
+}
+.res-pill:hover {
+    background: var(--mac-accent);
+    border-color: var(--mac-accent);
+    color: #fff;
+    transform: translateY(-1px);
+}
+.res-pill.res-more {
+    background: var(--mac-blue-soft);
+    color: var(--mac-blue);
+    border-color: transparent;
+}
+.res-pill.res-more:hover {
+    background: var(--mac-blue);
+    color: #fff;
+}
+
+/* ---------- Feature Dual Cards (Bottom Showcase on Homepage) ---------- */
+.feature-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.15rem;
+    margin-top: 2rem;
+}
+
+.mac-feature-banner {
+    position: relative;
+    min-height: 240px;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid var(--mac-border);
+    box-shadow: var(--shadow-card);
+    display: flex;
+    align-items: flex-end;
+    text-decoration: none;
+    transition: transform 0.28s var(--ease-mac), box-shadow 0.28s var(--ease-mac);
+}
+.mac-feature-banner:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card-hover);
+}
+.mac-feature-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(9, 9, 11, 0.84) 0%, rgba(9, 9, 11, 0.18) 65%);
+}
+.mac-feature-banner.banner-build { background-image: url("./images/img_1.jpg"); }
+.mac-feature-banner.banner-ai    { background-image: url("./images/img_2.jpg"); }
+
+.mac-feature-overlay {
+    position: relative;
+    z-index: 1;
+    padding: 1.4rem 1.55rem;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.mac-feature-overlay h3 {
+    color: #fff;
+    font-size: 1.22rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+.mac-feature-overlay p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.85rem;
+    margin: 0;
+}
+.mac-feature-arrow {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1rem;
+    transition: background 0.2s var(--ease-mac), transform 0.2s var(--ease-mac);
+}
+.mac-feature-banner:hover .mac-feature-arrow {
+    background: var(--mac-accent);
+    transform: translateX(3px);
+}
+
+/* ---------- Participation & Achievements Timeline Cards ---------- */
+.achievements-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.35rem;
+}
+
+.achievement-card {
+    background: var(--mac-surface);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border: 1px solid var(--mac-border);
+    box-shadow: var(--mac-specular), var(--shadow-card);
+    border-radius: var(--radius-lg);
+    padding: 1.45rem 1.6rem;
+    transition: box-shadow 0.25s var(--ease-mac), border-color 0.25s var(--ease-mac);
+}
+.achievement-card:hover {
+    box-shadow: var(--mac-specular), var(--shadow-card-hover);
+    border-color: var(--mac-border-strong);
+}
+
+.achievement-card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    padding-bottom: 0.9rem;
+    margin-bottom: 1.1rem;
+    border-bottom: 1px solid var(--mac-divider);
+}
+.achievement-card-head h3 {
+    font-size: 1.18rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--mac-text);
+}
+.achievement-year-tag {
+    font-size: 0.76rem;
+    font-weight: 700;
+    padding: 0.24rem 0.68rem;
+    border-radius: 999px;
+    background: var(--mac-accent-soft);
+    color: var(--mac-accent);
+    font-variant-numeric: tabular-nums;
+}
+
+.achievement-body {
+    display: grid;
+    grid-template-columns: minmax(250px, 1fr) 1.85fr;
+    gap: 1.35rem;
+    align-items: start;
+}
+
+.achievement-teams {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+.achievement-teams li {
+    background: var(--mac-fill);
+    border: 1px solid var(--mac-border);
+    border-radius: var(--radius-sm);
+    padding: 0.65rem 0.85rem;
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+.achievement-teams .team-name {
+    font-weight: 600;
+    color: var(--mac-text);
+    display: block;
+}
+.achievement-teams .team-sub {
+    font-size: 0.8rem;
+    color: var(--mac-text-secondary);
+    margin-top: 0.2rem;
+}
+.achievement-teams .team-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-top: 0.45rem;
+}
+
+/* Uniform macOS Photo Grid */
+.mac-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(138px, 1fr));
+    gap: 0.65rem;
+}
+
+.mac-photo-thumb {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 3;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--mac-border);
+    background: var(--mac-fill);
+    cursor: zoom-in;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.22s var(--ease-mac), box-shadow 0.22s var(--ease-mac);
+}
+.mac-photo-thumb:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
+}
+.mac-photo-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s var(--ease-mac);
+}
+.mac-photo-thumb:hover img {
+    transform: scale(1.05);
+}
+
+/* ---------- Video & R&D Cards (Zero Overlap!) ---------- */
+.mac-video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.15rem;
+    margin-bottom: 2rem;
+}
+.mac-video-grid.cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.mac-video-card {
+    background: var(--mac-surface);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border: 1px solid var(--mac-border);
+    box-shadow: var(--mac-specular), var(--shadow-card);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.22s var(--ease-mac), box-shadow 0.22s var(--ease-mac);
+}
+.mac-video-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--mac-specular), var(--shadow-card-hover);
+}
+
+.mac-video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #0d0d0f;
+    overflow: hidden;
+}
+.mac-video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.mac-video-external {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    padding: 1.25rem;
+    text-align: center;
+    background: radial-gradient(circle at 30% 20%, rgba(225, 29, 72, 0.32), rgba(15, 23, 42, 0.95));
+    color: #fff;
+    text-decoration: none;
+}
+.mac-video-external:hover {
+    color: #fff;
+}
+.mac-video-play {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: transform 0.2s var(--ease-mac), background 0.2s var(--ease-mac);
+}
+.mac-video-external:hover .mac-video-play {
+    transform: scale(1.08);
+    background: var(--mac-accent);
+}
+
+.mac-video-body {
+    padding: 0.95rem 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    flex: 1;
+}
+.mac-video-body h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--mac-text);
+}
+.mac-video-body p {
+    font-size: 0.84rem;
+    color: var(--mac-text-secondary);
+    margin: 0;
+    line-height: 1.55;
+}
+
+/* ---------- Contact Page (macOS Cards + Terminal + Responsive Map) ---------- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.contact-link-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.9rem 1.2rem;
+    border-bottom: 1px solid var(--mac-divider);
+    text-decoration: none;
+    color: var(--mac-text);
+    transition: background 0.16s var(--ease-mac);
+}
+.contact-link-item:last-child {
+    border-bottom: none;
+}
+.contact-link-item:hover {
+    background: var(--mac-fill);
+    color: var(--mac-text);
+}
+.contact-link-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    min-width: 0;
+}
+.contact-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: var(--mac-fill);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05rem;
+    flex-shrink: 0;
+}
+.contact-link-label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: block;
+}
+.contact-link-url {
+    font-size: 0.78rem;
+    color: var(--mac-text-tertiary);
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.mac-terminal {
+    background: #161618;
+    color: #e5e5ea;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-window);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.mac-terminal .mac-titlebar {
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+.mac-terminal .mac-window-title {
+    color: #98989d;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.75rem;
+}
+.mac-terminal-body {
+    padding: 1.25rem 1.4rem;
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.84rem;
+    line-height: 1.85;
+    flex: 1;
+}
+.mac-terminal-body .prompt {
+    color: #30d158;
+    margin-right: 0.45rem;
+}
+.mac-terminal-body .key {
+    color: #64d2ff;
+    display: inline-block;
+    min-width: 6.2rem;
+}
+.mac-terminal-body a {
+    color: #ffd60a;
+}
+.mac-terminal-body a:hover {
+    color: #ff6482;
+    text-decoration: underline;
+}
+
+.mac-map-frame {
+    width: 100%;
+    height: 420px;
+    border: 0;
+    display: block;
+}
+
+/* ---------- macOS Quick Look Lightbox ---------- */
+.mac-quicklook-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(0, 0, 0, 0.68);
+    backdrop-filter: saturate(160%) blur(18px);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.22s var(--ease-mac), visibility 0.22s var(--ease-mac);
+}
+.mac-quicklook-backdrop.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.mac-quicklook-window {
+    background: var(--mac-glass-strong);
+    border: 1px solid var(--mac-border-strong);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+    max-width: min(1040px, 95vw);
+    max-height: 90vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transform: scale(0.96);
+    transition: transform 0.22s var(--ease-mac);
+}
+.mac-quicklook-backdrop.open .mac-quicklook-window {
+    transform: scale(1);
+}
+
+.mac-quicklook-stage {
+    position: relative;
+    background: #0b0b0d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    max-height: calc(90vh - 52px);
+    overflow: hidden;
+}
+.mac-quicklook-stage img {
+    max-width: 100%;
+    max-height: calc(90vh - 56px);
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.ql-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: rgba(28, 28, 30, 0.65);
+    backdrop-filter: blur(12px);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background 0.18s ease, transform 0.18s ease;
+}
+.ql-nav-btn:hover {
+    background: rgba(225, 29, 72, 0.85);
+    transform: translateY(-50%) scale(1.06);
+}
+.ql-prev { left: 14px; }
+.ql-next { right: 14px; }
+
+.ql-close-dot {
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    position: relative;
+}
+
+/* ---------- Footer ---------- */
+.mac-footer {
+    margin-top: 3.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--mac-divider);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.85rem;
+    font-size: 0.82rem;
+    color: var(--mac-text-tertiary);
+}
+.mac-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.mac-footer-links a {
+    color: var(--mac-text-secondary);
+    font-size: 0.82rem;
+}
+.mac-footer-links a:hover {
+    color: var(--mac-accent);
+}
+
+/* ---------- Utility Hidden Filter ---------- */
+[hidden] {
+    display: none !important;
+}
+
+/* ---------- Responsive (Tablet & Mobile) ---------- */
+@media (max-width: 991.98px) {
+    .mac-mobile-toggle {
+        display: inline-flex;
+    }
+
+    .mac-nav-collapse {
+        display: none;
+        position: absolute;
+        top: calc(100% + 8px);
+        left: 0;
+        right: 0;
+        background: var(--mac-glass-strong);
+        backdrop-filter: saturate(180%) blur(28px);
+        -webkit-backdrop-filter: saturate(180%) blur(28px);
+        border: 1px solid var(--mac-border-strong);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-window);
+        padding: 0.65rem;
+        z-index: 1050;
+    }
+    .mac-nav-collapse.show {
+        display: block;
+    }
+
+    .mac-nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.2rem;
+    }
+    .mac-nav-link {
+        display: flex;
+        width: 100%;
+        padding: 0.58rem 0.85rem;
+        font-size: 0.9rem;
+        justify-content: space-between;
+    }
+    .mac-navbar .dropdown-menu {
+        position: static !important;
+        transform: none !important;
+        box-shadow: none;
+        background: var(--mac-fill);
+        border-color: var(--mac-border);
+        margin-top: 0.25rem !important;
+        max-height: 260px;
+    }
+
+    .bento-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .bento-about,
+    .contact-grid,
+    .achievement-body {
+        grid-template-columns: 1fr;
+    }
+    .mac-video-grid.cols-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .mac-shell {
+        padding: 0.6rem 0.85rem 2.5rem;
+    }
+    .mac-brand-sub {
+        display: none;
+    }
+    .mac-hero {
+        min-height: 330px;
+        border-radius: var(--radius-lg);
+    }
+    .mac-hero.subpage-hero {
+        min-height: 220px;
+    }
+    .mac-hero-content {
+        padding: 1.35rem 1.25rem;
+    }
+    .bento-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.75rem;
+    }
+    .bento-card {
+        padding: 1.05rem 1.1rem;
+    }
+    .stat-value {
+        font-size: 1.5rem;
+    }
+    .feature-cards-grid,
+    .mac-video-grid,
+    .mac-video-grid.cols-3 {
+        grid-template-columns: 1fr;
+    }
+    .mac-list-row {
+        padding: 0.85rem 1rem;
+    }
+    .achievement-card {
+        padding: 1.1rem;
+    }
+    .mac-photo-grid {
+        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    }
+    .mac-map-frame {
+        height: 320px;
+    }
+}
