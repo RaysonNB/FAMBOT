@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+    <head>
+        <script src="../assets/js/color-modes.js"></script>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Research &amp; Development — Macau Fablab AI Robotics</title>
+        <meta name="description" content="Explore Macau Fablab R&D modules: RGB-D computer vision, CNN training, person re-identification, SLAM indoor navigation, quadruped robotics, autonomous drones, and robotic arm manipulation.">
+        <meta name="author" content="Kin Un Lam (Kinda), Macau Fablab">
+
+        <link rel="canonical" href="https://supercatex.github.io/pages/research_n_development.html">
+        <link rel="icon" type="image/svg+xml" href="../assets/brand/favicon.svg">
+        <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="../style.css?v=2026" rel="stylesheet">
+
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-SSS0BVTYRK"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-SSS0BVTYRK');
+        </script>
+    </head>
+
+    <body data-page="rnd">
+        <div class="mac-shell">
+            <header id="site-header"></header>
+
+            <main>
+                <section class="mac-hero subpage-hero hero-rnd" aria-label="Research and Development Banner">
+                    <div class="mac-hero-chrome">
+                        <div class="mac-traffic-lights" aria-hidden="true">
+                            <span class="mac-dot red"></span>
+                            <span class="mac-dot yellow"></span>
+                            <span class="mac-dot green"></span>
+                        </div>
+                        <span class="mac-hero-pill" data-zh="實驗室模組與學生專題">Lab Prototypes &amp; Modules</span>
+                    </div>
+                    <div class="mac-hero-content">
+                        <div class="mac-hero-copy">
+                            <span class="mac-hero-eyebrow" data-zh="核心技術與實驗成果">Sharing Our Journey · Actions &amp; Insights</span>
+                            <h1 data-zh="研發與技術實踐">Research &amp; Development</h1>
+                            <p data-zh="從底層 OpenCV 視覺與自訂 CNN 訓練，到行人重識別跟隨、SLAM 室內導航、四足機械人與機械臂抓取控制。">From foundational computer vision and custom CNN datasets to person re-identification, SLAM navigation, quadrupeds, and robotic manipulation.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="mac-section">
+                    <div class="mac-section-head">
+                        <div>
+                            <div class="mac-section-eyebrow" data-zh="技術原型演示庫">Technical Demos</div>
+                            <h2 class="mac-section-title" data-zh="電腦視覺、自主導航與機械控制">Vision, Navigation &amp; Manipulation</h2>
+                        </div>
+                        <div class="mac-filter-bar" role="group" aria-label="Filter R&D modules" data-filter-group data-filter-target=".rnd-item">
+                            <button type="button" class="mac-filter-btn active" data-filter="all" aria-pressed="true" data-zh="全部模組">All</button>
+                            <button type="button" class="mac-filter-btn" data-filter="vision" aria-pressed="false" data-zh="視覺與深度學習">Vision &amp; AI</button>
+                            <button type="button" class="mac-filter-btn" data-filter="nav" aria-pressed="false" data-zh="SLAM 與移動平台">SLAM &amp; Mobility</button>
+                            <button type="button" class="mac-filter-btn" data-filter="arm" aria-pressed="false" data-zh="機械臂與物聯網">Manipulation &amp; IoT</button>
+                        </div>
+                    </div>
+
+                    <div class="mac-video-grid cols-3">
+                        <article class="mac-video-card rnd-item" data-category="vision">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/1QKhWT6lv-c8trYwXKyg9j-O-OWKLTjbF/preview" title="Color Detection OpenCV" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="OpenCV 色彩檢測">Color Detection</h4>
+                                <p data-zh="運用 OpenCV 色彩空間濾波即時追蹤與辨識特定顏色目標。">Real-time segmentation and tracking of target colors using OpenCV.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="vision">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/1fxQAxqnU55LMaLUVoTLLKblrIJzYdJo2/preview" title="RGB-D Camera Sensing" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="RGB-D 深度視覺感知">RGB-D Camera Sensing</h4>
+                                <p data-zh="融合彩色影像與深度點雲資訊，實現三維空間定位與測距。">Fusing RGB imagery with depth streams for 3D spatial perception.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="vision">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/17cI_rqYn27IT_FACP-qpxwLKzFZkvbFH/preview" title="Custom CNN Training" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="自訂數據集 CNN 訓練">Custom CNN Training</h4>
+                                <p data-zh="建立專屬家居物件數據集並訓練輕量化卷積神經網絡模型。">Collecting custom household datasets to train lightweight CNN classifiers.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="vision arm">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/1dEiSDdQWjHgsNCau3aLnyOF_17fG_ssr/preview" title="Face Detection and Re-ID" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="人臉識別與物品借還系統">Face Detection &amp; Re-ID</h4>
+                                <p data-zh="結合人臉識別技術開發自動化實驗室工具借用與歸還登記系統。">Automated lab equipment lending and return system using facial recognition.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="vision nav">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/1SiwMAdK1H3VNyQiE34KEi5PEa0SQvnFL/preview" title="Follow Me Person Tracking" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="Follow-Me 行人持續追蹤">Follow-Me Person Tracking</h4>
+                                <p data-zh="整合 YOLO 與 OpenVINO 行人重識別，在遮擋環境下穩定鎖定同一目標。">Persistent target locking across occlusions using YOLO and OpenVINO Re-ID.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="vision arm">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/1k3lHy7FaZjTa5IRsjMU1bw9XrQUP4f90/preview" title="CNN in Smart IoT Cabinet" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="AIoT 智慧零件檢索櫃">CNN in Smart IoT</h4>
+                                <p data-zh="支援影像辨識與語音搜尋的智慧零件櫃，協助新生快速認識各類電子零件。">Voice- and vision-searchable smart parts cabinet helping new students identify components.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="vision">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/1Dy8FbwhVWbLR_nohwUoKlQtYiidk4eVd/preview" title="Human Pose Estimation" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="OpenPose 姿態評估">Human Pose Estimation</h4>
+                                <p data-zh="利用 OpenPose 骨架關節點與幾何斜率計算，即時判斷運動姿勢是否標準。">Evaluating posture accuracy via OpenPose skeletal keypoints and joint geometry.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="vision">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/1P5TcDlXS0HC6euWdzcwWsnwX8YT_pKgE/preview" title="Assistive Object Detection" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="視障輔助物件偵測">Assistive Object Detection</h4>
+                                <p data-zh="運用即時物件偵測與語音回饋技術，協助視障人士更輕鬆尋找日常物品。">Object detection and audio guidance assisting visually impaired users in locating items.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="nav">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/1fMXTNW7hHIN7-MCIAfqkmX0Etzd_L25o/preview" title="SLAM and Auto Parking" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="室內 SLAM 建圖與自動泊車">SLAM &amp; Indoor Navigation</h4>
+                                <p data-zh="基於同步定位與建圖 (SLAM) 實現室內路徑規劃及自動精準泊車。">Indoor mapping, path planning, and autonomous parking in structured spaces.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="nav">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/1qc57YkhgfDT7_X-t6qVXYfdBuQQuTRoI/preview" title="Autonomous Drone Landing" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="無人機視覺自主降落">Autonomous Drone Landing</h4>
+                                <p data-zh="透過下視視覺地標追蹤控制無人機進行精準自主對位與降落。">Vision-guided fiducial tracking for precision autonomous UAV landing.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="nav">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/1ebInjUcqsjOgSYn5uBalMRuQUPRlSkEz/preview" title="Quadruped A1 SLAM and Navigation" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="A1 四足機械狗 SLAM 導航">A1 Quadruped SLAM &amp; Navigation</h4>
+                                <p data-zh="於四足仿生機械人平台上部署激光雷達 SLAM 與動態避障導航。">LiDAR SLAM and autonomous obstacle avoidance on an A1 quadruped robot.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="arm">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/1TQIhiKGbOAa35sLjPL2xPRDviNN5u_Xz/preview" title="Robotic Arm Manipulation 1" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="多軸機械臂運動學控制 I">Robotic Arm Manipulation I</h4>
+                                <p data-zh="逆運動學解算與視覺引導抓取家庭日常物品實驗。">Inverse kinematics planning and vision-guided household object grasping.</p>
+                            </div>
+                        </article>
+
+                        <article class="mac-video-card rnd-item" data-category="arm">
+                            <div class="mac-video-frame">
+                                <iframe loading="lazy" src="https://drive.google.com/file/d/13_zSRwk0STEK6eDLK42MIzwY8Tc7haEg/preview" title="Robotic Arm Manipulation 2" allow="autoplay; fullscreen"></iframe>
+                            </div>
+                            <div class="mac-video-body">
+                                <h4 data-zh="多軸機械臂協作抓取 II">Robotic Arm Manipulation II</h4>
+                                <p data-zh="服務機械人移動底盤與機械臂協同夾取及遞送任務測試。">Coordinated mobile manipulation and object handover for domestic tasks.</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </main>
+
+            <footer id="site-footer"></footer>
+        </div>
+
+        <script src="../assets/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="../assets/js/site.js?v=2026"></script>
+    </body>
+</html>
