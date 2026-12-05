@@ -395,3 +395,48 @@
         applyLanguage(getSavedLang());
     });
 })();
+
+/* Apple-style carousel */
+(function () {
+    document.addEventListener('DOMContentLoaded', function () {
+        var track = document.getElementById('appleTrack');
+        if (!track) return;
+        var cards = track.querySelectorAll('.apple-card');
+        var dotsWrap = document.getElementById('appleDots');
+        var playBtn = document.getElementById('applePlay');
+        var idx = 0, playing = true, DURATION = 5000, start = performance.now();
+        cards.forEach(function (_, i) {
+            var d = document.createElement('button');
+            d.type = 'button'; d.className = 'apple-dot'; d.setAttribute('aria-label', 'Slide ' + (i + 1));
+            d.addEventListener('click', function () { go(i); });
+            dotsWrap.appendChild(d);
+        });
+        var dots = dotsWrap.querySelectorAll('.apple-dot');
+        function perView() { return Math.max(1, Math.round(track.clientWidth / cards[0].offsetWidth)); }
+        function go(i) {
+            idx = Math.max(0, Math.min(i, cards.length - 1));
+            track.scrollTo({ left: cards[idx].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+            mark(); start = performance.now();
+        }
+        function mark() { dots.forEach(function (d, i) { d.classList.toggle('active', i === idx); d.style.setProperty('--prog', '0%'); }); }
+        track.addEventListener('scroll', function () {
+            var best = 0, min = 1e9;
+            cards.forEach(function (c, i) { var dist = Math.abs(c.offsetLeft - track.offsetLeft - track.scrollLeft); if (dist < min) { min = dist; best = i; } });
+            if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 2) best = cards.length - 1;
+            if (best !== idx) { idx = best; mark(); start = performance.now(); }
+        }, { passive: true });
+        playBtn.addEventListener('click', function () {
+            playing = !playing; playBtn.textContent = playing ? '\u275A\u275A' : '\u25B6';
+            playBtn.setAttribute('aria-label', playing ? 'Pause autoplay' : 'Play autoplay'); start = performance.now();
+        });
+        function tick(now) {
+            if (playing && !document.hidden) {
+                var p = Math.min((now - start) / DURATION, 1);
+                dots[idx].style.setProperty('--prog', (p * 100) + '%');
+                if (p >= 1) { go(idx >= cards.length - 1 ? 0 : idx + 1); }
+            }
+            requestAnimationFrame(tick);
+        }
+        mark(); requestAnimationFrame(tick);
+    });
+})();
